@@ -1,0 +1,6 @@
+{
+  "name": "ClientFlow",
+  "description": "ClientFlow by BASIXERA TECH — Client and Project Management SaaS platform for managing enquiries, follow-ups, clients, projects, tasks, milestones, documents, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
